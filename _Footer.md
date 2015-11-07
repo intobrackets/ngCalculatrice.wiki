@@ -1,0 +1,2 @@
+ngCalculatrice@intobrackets
+all rights reserved 2015
